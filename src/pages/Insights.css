@@ -1,0 +1,227 @@
+.insights {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ─── Top Cards ──────────────────────────────────────────────── */
+.insights__top-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.insights__top-card {
+  padding: 24px;
+}
+
+.insights__top-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.insights__card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insights__card-icon--housing {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+.insights__card-icon--merchant {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+/* ─── Middle Section ─────────────────────────────────────────── */
+.insights__middle {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 20px;
+}
+
+.insights__bar-card {
+  padding: 24px;
+}
+
+.insights__bar-container {
+  height: 300px;
+  margin-top: 16px;
+}
+
+.insights__observations-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.insights__obs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.insights__obs-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.insights__obs-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insights__obs-icon--success {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.insights__obs-icon--info {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.insights__obs-icon--warning {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+.insights__obs-text {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin-bottom: 2px;
+}
+
+.insights__obs-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ─── Prediction ─────────────────────────────────────────────── */
+.insights__prediction {
+  background: var(--warning-light);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-top: auto;
+}
+
+.insights__prediction-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--warning);
+  margin-bottom: 8px;
+}
+
+.insights__prediction-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ─── Bottom ─────────────────────────────────────────────────── */
+.insights__bottom {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 20px;
+}
+
+.insights__stat-card {
+  padding: 24px;
+}
+
+.insights__stat-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.insights__stat-badge {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.insights__stat-badge--success {
+  color: var(--success);
+}
+
+.insights__stat-mini-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 40px;
+}
+
+.insights__mini-bar {
+  width: 8px;
+  background: var(--primary-light);
+  border-radius: 2px;
+  transition: height 0.3s ease;
+}
+
+.insights__mini-bar:nth-child(even) {
+  background: var(--primary);
+  opacity: 0.3;
+}
+
+.insights__download-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.insights__download-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(51, 84, 244, 0.3);
+}
+
+.insights__download-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.insights__download-card .card__sublabel {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .insights__top-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .insights__middle {
+    grid-template-columns: 1fr;
+  }
+
+  .insights__bottom {
+    grid-template-columns: 1fr;
+  }
+}

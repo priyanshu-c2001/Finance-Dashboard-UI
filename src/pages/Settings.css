@@ -1,0 +1,219 @@
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 900px;
+}
+
+.settings__section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settings__section-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+}
+
+.settings__section-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+/* ─── Profile ────────────────────────────────────────────────── */
+.settings__profile-card {
+  padding: 28px;
+}
+
+.settings__avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.settings__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.settings__profile-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.settings__profile-title {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.settings__change-avatar {
+  margin-top: 4px;
+  color: var(--primary) !important;
+  padding: 2px 0 !important;
+  font-size: 13px !important;
+}
+
+/* ─── Role Management ────────────────────────────────────────── */
+.settings__roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.settings__role-card {
+  padding: 24px;
+  cursor: pointer;
+  position: relative;
+  transition: all var(--transition-base);
+  border: 2px solid var(--border);
+}
+
+.settings__role-card:hover {
+  border-color: var(--primary);
+}
+
+.settings__role-card--active {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.settings__role-radio {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.settings__radio {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border-strong);
+  border-radius: 50%;
+  transition: all var(--transition-fast);
+}
+
+.settings__radio--checked {
+  border-color: var(--primary);
+  background: var(--primary);
+  box-shadow: inset 0 0 0 3px white;
+}
+
+.settings__role-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.settings__role-icon--admin {
+  background: var(--primary);
+  color: white;
+}
+
+.settings__role-icon--viewer {
+  background: var(--bg);
+  color: var(--text-secondary);
+}
+
+.settings__role-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.settings__role-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.settings__role-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background: var(--primary-light);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  color: var(--primary);
+  line-height: 1.5;
+}
+
+/* ─── General Settings ───────────────────────────────────────── */
+.settings__general {
+  padding: 28px;
+}
+
+.settings__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 8px 0;
+}
+
+.settings__row-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.settings__row-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.settings__divider {
+  height: 1px;
+  background: var(--border);
+  margin: 16px 0;
+}
+
+.settings__notification-group {
+  width: 100%;
+}
+
+.settings__notification-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.settings__notification-item + .settings__notification-item {
+  border-top: 1px solid var(--border);
+}
+
+/* ─── Footer ─────────────────────────────────────────────────── */
+.settings__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .settings__roles {
+    grid-template-columns: 1fr;
+  }
+
+  .settings__row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

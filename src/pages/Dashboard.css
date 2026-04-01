@@ -1,0 +1,230 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ─── Summary ────────────────────────────────────────────────── */
+.dashboard__summary {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.dashboard__balance-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  min-height: 160px;
+}
+
+.dashboard__balance-icon {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+}
+
+.dashboard__balance-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.dashboard__change {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.3px;
+}
+
+.dashboard__change--up {
+  background: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.dashboard__tagline {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+.dashboard__side-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard__metric-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.dashboard__metric-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dashboard__metric-icon--income {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.dashboard__metric-icon--expense {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+/* ─── Charts ─────────────────────────────────────────────────── */
+.dashboard__charts {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.dashboard__chart-card {
+  padding: 24px;
+}
+
+.dashboard__chart-container {
+  height: 260px;
+  margin-top: 8px;
+}
+
+.dashboard__donut-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard__donut-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.dashboard__donut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.dashboard__donut-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.dashboard__donut-value {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+.dashboard__donut-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+  width: 100%;
+}
+
+.dashboard__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.dashboard__legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ─── Recent Transactions ────────────────────────────────────── */
+.dashboard__tx-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard__tx-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.dashboard__tx-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.dashboard__tx-cat {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.dashboard__tx-date {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.dashboard__tx-amount {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.dashboard__tx-amount--income {
+  color: var(--success);
+}
+
+.dashboard__tx-amount--expense {
+  color: var(--danger);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .dashboard__summary {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard__side-cards {
+    flex-direction: row;
+  }
+
+  .dashboard__charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard__side-cards {
+    flex-direction: column;
+  }
+}
